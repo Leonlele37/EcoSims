@@ -1,0 +1,23 @@
+.Background {
+    flex-grow: 1;
+    background-color: rgb(144, 144, 144);
+}
+
+.options-slider {
+    background-color: rgba(87, 87, 87, 0.47);
+}
+
+.options-screen-button {
+    flex-grow: 1;
+    align-self: stretch;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    right: auto;
+}
+
+.options-footer {
+    flex-grow: 1;
+    align-items: center;
+    flex-direction: row;
+}

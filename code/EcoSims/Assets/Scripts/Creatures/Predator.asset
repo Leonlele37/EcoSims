@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d622b5eb1502494a9eee58d80efb8df, type: 3}
+  m_Name: Predator
+  m_EditorClassIdentifier: 
+  speciesName: Predator
+  speed: 2
+  hungerRate: 0.1
+  hungerThreshold: 1
+  reproductionCooldown: 10
+  visionRange: 10
+  isPredator: 1
+  preyTargets:
+  - {fileID: 11400000, guid: f72e4958d1c565d46bd85c5fbaeeeb07, type: 2}
+  animalPrefab: {fileID: 5106537953034635001, guid: 34f9d3fa104675047906cbf439ddc046, type: 3}

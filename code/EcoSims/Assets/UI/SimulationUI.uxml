@@ -1,0 +1,47 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/SimulationUI.uss?fileID=7433441132597879392&amp;guid=568df1e1cc702964da13c903a3d0afd3&amp;type=3#SimulationUI" />
+    <engine:VisualElement style="flex-grow: 1;">
+        <engine:VisualElement style="flex-grow: 1; flex-direction: row;">
+            <engine:VisualElement style="flex-grow: 1; flex-direction: column; align-items: stretch; justify-content: flex-start; align-self: stretch;">
+                <engine:VisualElement style="flex-grow: 1; background-color: rgb(144, 150, 165); align-items: center; justify-content: space-between; align-self: flex-start; margin-bottom: 0; max-height: 135px; left: 10px; top: 10px;">
+                    <engine:IntegerField label="Score" value="0" is-delayed="false" name="Score" focusable="false" class="counter" />
+                    <engine:IntegerField label="Food" value="0" is-delayed="false" name="Food" focusable="false" style="align-items: center; top: auto; left: auto; background-color: rgb(144, 150, 165); margin-left: 2px;" />
+                    <engine:IntegerField label="Building material" value="0" is-delayed="false" name="BuildingMaterial" focusable="false" style="align-items: center; top: auto; left: auto; background-color: rgb(144, 150, 165);" />
+                </engine:VisualElement>
+            </engine:VisualElement>
+            <engine:VisualElement style="flex-grow: 1;" />
+        </engine:VisualElement>
+        <engine:VisualElement style="flex-grow: 1; align-items: center; align-self: center;">
+            <engine:VisualElement style="flex-grow: 1; align-items: stretch; align-self: stretch; justify-content: flex-end;">
+                <engine:VisualElement name="OptionsContainer" focusable="true" style="flex-grow: 1; border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; border-bottom-left-radius: 10px; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0); background-color: rgb(144, 150, 165); padding-left: 10px; padding-right: 10px; padding-top: 10px; padding-bottom: 10px; display: none;">
+                    <engine:Button text="Return to simulation" name="Unpause" class="options-button" />
+                    <engine:Button text="End simulation" name="EndScreen" class="options-button" />
+                    <engine:Slider label="Audio" value="0.5" high-value="1" name="Audio" style="flex-direction: column; background-color: rgba(0, 0, 0, 0); -unity-text-align: upper-center;" />
+                </engine:VisualElement>
+            </engine:VisualElement>
+            <engine:VisualElement style="flex-grow: 1; justify-content: flex-end; align-items: center; align-self: center;">
+                <engine:VisualElement style="flex-grow: 1; justify-content: center; align-self: center; flex-direction: column;">
+                    <engine:VisualElement style="flex-grow: 1;" />
+                    <engine:VisualElement name="ToolbarPopout" focusable="true" style="flex-grow: 1; flex-direction: row; align-items: center; background-color: rgb(0, 0, 0); justify-content: center; align-self: auto; max-height: 20%; display: none;">
+                        <engine:IntegerField value="0" name="SettlerCount" focusable="false" tooltip="Number of settlers without work" style="max-width: 45px; max-height: 30px; font-size: 10px;" />
+                        <engine:Button name="MinusHuntersButton" tooltip="Make less settlers hunt" style="scale: 1 1; background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=-741847973&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_6&quot;);" />
+                        <engine:Button name="PlusHuntersButton" tooltip="Make more settlers hunt" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=939124067&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_5&quot;);" />
+                        <engine:Button name="MinusGatherersButton" tooltip="Make less settlers gather" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=-741847973&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_6&quot;);" />
+                        <engine:Button name="PlusGatherersButton" tooltip="Make more settlers gather" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=939124067&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_5&quot;);" />
+                        <engine:IntegerField value="0" name="HunterCount" focusable="false" tooltip="Number of hunters" style="max-width: 45px; max-height: 30px; font-size: 10px;" />
+                        <engine:IntegerField value="0" name="GathererCount" focusable="false" tooltip="Number of gatherers" style="max-width: 45px; max-height: 30px; font-size: 10px;" />
+                    </engine:VisualElement>
+                    <engine:VisualElement name="Toolbar" focusable="true" style="flex-grow: 1; flex-direction: row; align-items: center; background-color: rgb(0, 0, 0); justify-content: center; align-self: center; max-height: 20%;">
+                        <engine:Button name="OptionsButton" tooltip="Open options" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=-5267239746835819233&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_0&quot;);" />
+                        <engine:Button name="PauseButton" tooltip="Pause/Resume simulation" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=1102186239&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_1&quot;);" />
+                        <engine:Button name="HunterButton" tooltip="Open hunting menu" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=-1785142139&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_4&quot;);" />
+                        <engine:Button name="HuntingTargetButton" tooltip="Decide if hunters hunt prey or predators" style="background-image: url(&quot;project://database/Assets/Textures/UI/PreyButton.asset?fileID=21300000&amp;guid=a2b4ed8acec23464f844a2aec5f1ebd6&amp;type=2#PreyButton&quot;);" />
+                        <engine:Button name="GatherButton" tooltip="Open gathering menu" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=1749625575&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_7&quot;);" />
+                        <engine:Button name="GatheringTileButton" tooltip="Designate a patch of grass to gather" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=-517741385&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_8&quot;);" />
+                        <engine:Button name="HouseButton" tooltip="Construct hut" style="background-image: url(&quot;project://database/Assets/Textures/UI/toolbarButtons.png?fileID=1708208204&amp;guid=d7505fe902594be4091b974068a6b3cc&amp;type=3#toolbarButtons_3&quot;);" />
+                    </engine:VisualElement>
+                </engine:VisualElement>
+            </engine:VisualElement>
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

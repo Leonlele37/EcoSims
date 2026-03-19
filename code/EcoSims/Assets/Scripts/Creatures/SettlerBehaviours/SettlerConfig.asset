@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2c9b8d712144f449d46b415a882806, type: 3}
+  m_Name: SettlerConfig
+  m_EditorClassIdentifier: 
+  speciesName: Settler
+  movementSpeed: 2
+  hungerRate: 1
+  hungerThreshold: 60
+  maxHunger: 100
+  reproductionCooldown: 30
+  settlerPrefab: {fileID: 7356089075985716889, guid: 9e6e9f4a51fc2f94dbd7e837f1bef032, type: 3}
